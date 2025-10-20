@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="lab2.css">
+</head>
+<body>
+
+    <h1 class="title">Form</h1>
+
+       
+    <section class="form-section">
+        <h2>Пошук книги за параметрами</h2>
+        <form>
+            
+            <div class="form-group">
+                <label for="title">Назва книги:</label>
+                <input type="text" id="title" name="title" placeholder="Введіть назву">
+            </div>
+
+            
+            <div class="form-group">
+                <label for="author">Автор:</label>
+                <input type="text" id="author" name="author" placeholder="Введіть автора">
+            </div>
+
+           
+            <div class="form-group">
+                <label for="genre">Жанр:</label>
+                <select id="genre" name="genre">
+                    <option>Детектив</option>
+                    <option>Фантастика</option>
+                    <option>Роман</option>
+                    <option>Наукова література</option>
+                </select>
+            </div>
+
+           
+            <div class="form-group">
+                <label>Тип книги:</label>
+                <label><input type="radio" name="type" value="ebook"> Електронна</label>
+                <label><input type="radio" name="type" value="paper"> Паперова</label>
+            </div>
+
+            
+            <div class="form-group">
+                <label>Додатково:</label>
+                <label><input type="checkbox" name="new"> Новинка</label>
+                <label><input type="checkbox" name="bestseller"> Бестселер</label>
+                <label><input type="checkbox" name="available"> В наявності</label>
+            </div>
+
+           
+            <div class="form-group buttons">
+                <button type="submit">Пошук</button>
+                <button type="reset">Очистити</button>
+            </div>
+        </form>
+    </section>
+
+    <div style="text-align:center; margin-top:20px;">
+        <a href="lab2.html">← Назад до автобіографії</a>
+    </div>
+
+</body>
+</html>

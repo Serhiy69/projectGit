@@ -1,0 +1,265 @@
+body {
+    background-color: #222;
+    color: #fff;
+    margin: 20px;
+}
+
+
+.title {
+    text-align: center;
+    font-size: 22px;
+    font-family: 'Book Antiqua', serif;
+    font-weight: bold;
+    text-transform: lowercase;
+}
+
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    font-size: 19px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-style: italic;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: 0.3s;
+
+}
+
+.menu a:hover {
+    background-color: #4CAF50;
+}
+
+
+.section {
+    margin: 30px 0;
+    padding: 15px;
+   
+}
+
+.section h2 {
+    font-style: italic ;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.childhood h2 { background-color: #ff6666; }
+.school h2 { background-color: #6699ff; }
+.university h2 { background-color: #66cc66; }
+
+
+.childhood p, .school p {
+    text-align: right;
+    font-size: 10pt;
+    font-family: 'Verdana', sans-serif;
+    line-height: 2;
+}
+
+.university p {
+    text-align: justify;
+     font-family: 'Book Antiqua', serif;
+}
+
+
+.flag {
+    display: block;
+    margin: 0 auto 10px auto;
+    width: 80px;
+}
+
+
+a {
+    color: #52709c;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.parent-link {
+    color: #ffcc00;
+    text-decoration: none;
+}
+.parent-link:visited {
+ text-transform: uppercase;
+    color: #ff0000; 
+}
+.parent-link:hover {
+    color: #ffffff;
+    text-shadow: 0 0 6px #ffffff;
+}
+
+a:hover {
+    color: #ffffff; 
+    text-shadow: 0 0 5px #ffffff; 
+}
+
+
+.grades {
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #333;
+    color: white;
+     font-family: 'Book Antiqua', serif;
+}
+
+.grades th, .grades td {
+    border: 1px solid white;
+    padding: 8px 16px;
+    text-align: center;
+}
+
+
+
+.form-section {
+    margin-top: 50px;
+    background-color: #444;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.form-section h2 {
+    text-align: center;
+    color: #ffcc00;
+    font-style: italic;
+}
+
+.form-group {
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.form-group label {
+    flex: 1;
+}
+
+.form-group input, .form-group select {
+    flex: 2;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+.buttons {
+    justify-content: center;
+    gap: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+
+blink {
+    animation: blinker 2s linear infinite;
+}
+
+@keyframes blinker {
+    50% { opacity: 0; }
+}
+    
+.card {
+    border-radius: 20px;
+    padding: 25px;
+    margin: 40px auto;
+    width: 80%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0.95; /* непрозорість*/
+}
+
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 15px rgba(255,255,255,0.2);
+}
+
+
+.childhood {
+    background: linear-gradient(135deg, #e07b7b, #f3b6b6);
+}
+
+.school {
+    background: linear-gradient(135deg, #7ea3e0, #b3c9f3);
+}
+
+.university {
+    background: linear-gradient(135deg, #7ac47a, #b7e3b7);
+}
+
+
+.card p {
+    color: #fefefe;
+}
+
+.photo-section {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.photo-section h2 {
+    font-style: italic;
+    color: #ffffff;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.photo-frame {
+    display: inline-block;
+    padding: 10px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #21cc1b, #2575fc); 
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.photo-frame:hover {
+    transform: rotate(-2deg) scale(1.05); 
+    box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+}
+
+.my-photo {
+    display: block;
+    border-radius: 15px;
+    max-width: 350px; 
+    height: auto;
+}
+.nav-button {
+    text-align: center;
+  background-color: #007bff;
+  color: black;
+  border: none;
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-button:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+a.nav-button{
+    color: black;
+}
